@@ -44,7 +44,8 @@
 
 ![玥玥宣传页 · 纸上版](web/og-1200x630.png)
 
-[打开宣传页](web/landing.html) · 设计说明：[web/PROMO-DESIGN.md](web/PROMO-DESIGN.md)
+线上：https://magnificent-gaufre-629323.netlify.app/ （纸上版待 Netlify 更新）  
+源文件：[web/landing.html](web/landing.html) · 设计说明：[web/PROMO-DESIGN.md](web/PROMO-DESIGN.md)
 
 2026-12-02 重做：暖白纸、暖墨、赭色主色；不用霓虹渐变，不写「网页能聊天」。
 
