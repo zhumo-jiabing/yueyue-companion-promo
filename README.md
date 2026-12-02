@@ -45,9 +45,11 @@
 ![玥玥分享卡](web/og-1200x630.png)
 
 线上：https://magnificent-gaufre-629323.netlify.app/  
-源文件：[web/landing.html](web/landing.html) · 设计说明：[web/PROMO-DESIGN.md](web/PROMO-DESIGN.md)
+源文件：[web/landing.html](web/landing.html) · 打赏页：[web/support.html](web/support.html) · 设计说明：[web/PROMO-DESIGN.md](web/PROMO-DESIGN.md)
 
-2026-12-02 按老板意见回到上一版深空设计，只更新 beta.15 数据；纸上版不采用。
+右上角可切换主题：**跟随时间（07:00–19:00 白天）/ 白天 / 深色**，选择记在本地；打赏页同步。
+
+2026-12-02 按老板意见保留深空版，只更新 beta.15 数据；纸上版不采用。
 
 ---
 
