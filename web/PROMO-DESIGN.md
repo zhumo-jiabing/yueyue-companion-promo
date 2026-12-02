@@ -7,12 +7,21 @@
 
 深色底、星空、金色/紫色微光；不是通用 AI 落地页的霓虹按钮，而是「深空里的一间屋子」。打赏页 `web/support.html` 沿用同一套深空语言。
 
+## 主题：跟随时间 / 白天 / 深色（2026-12-02 加）
+
+- 右上角「跟随时间」按钮：`跟随时间` / `白天` / `深色` 三选一，写入 `localStorage['yueyue_theme']`，宣传页与打赏页共用。
+- 跟随时间：**07:00–19:00 白天，19:00–次日 07:00 深色**；每 30 秒、窗口重新聚焦、页面重新可见时检查一次，跨过时间点自动切换；不刷新页面。
+- 白天不是简单反色：暖白纸 `#F6F1E7` + 暖墨 `#24201A` + 赭色 `#A6641E`，深空版的版式、立绘框、金色识别保留；`#stars` 在白天隐藏，aurora/grid 降透明度。
+- 主题按钮与菜单在 `web/landing.html`、`web/support.html` 各一套；`localStorage` 共用，打赏页选了深色，回宣传页仍是深色。
+- 默认 `auto`，不写 localStorage；用户选过就记住，直到再改。
+
 ## 文件
 
-- 页面：`web/landing.html`（54,257 B；本地与线上主体一致）
-- 打赏页：`web/support.html`（26,638 B；深空版，群号/收款码/感谢名单）
+- 页面：`web/landing.html`（68,271 B；含主题 CSS/JS 与白天覆盖）
+- 打赏页：`web/support.html`（34,788 B；深空版 + 主题切换，群号/收款码/感谢名单）
 - 分享卡：`web/og-1200x630.png`（284,016 B / sha16 `6D6B2D64AB2A77C0`）
-- 静态包：`web/dist-static/`（`python web/build-static.py`）
+- 静态包：`web/dist-static/`（`python web/build-static.py`；dist `index.html` 68,271 B，`support.html` 34,463 B）
+- 拖拽包：`web/dist-static-上传用.zip`（3,446,612 B）
 - 纸上版备份：`web/landing-v3-paper.html`（本地留档，不上线）
 
 ## 设计 token
@@ -28,6 +37,20 @@
 | 紫 | `#8B7FF0` |
 | 青 | `#5FD3C4` |
 | 细线 | `rgba(255,255,255,.085)` |
+
+白天 token：
+
+| 用途 | 值 |
+|---|---|
+| 纸底 | `#F6F1E7` |
+| 次级纸 | `#FBF7EF` |
+| 暖墨 | `#24201A` |
+| 弱墨 | `#6F6657` |
+| 赭色 | `#A6641E` |
+| 深赭 | `#8A4E12` |
+| 紫 | `#5A4FA0` |
+| 青 | `#2C7A6B` |
+| 细线 | `rgba(36,32,26,.14)` |
 
 字体：正文 `PingFang SC / Microsoft YaHei`；不加载外部字体，不依赖 CDN。
 
