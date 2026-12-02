@@ -9,7 +9,7 @@
 
 ## 文件
 
-- 页面源文件：`web/landing.html`（由 `landing-v3.html` 定稿复制）
+- 页面源文件：`web/landing.html`（工作副本 `web/landing-v3.html` 仅本地留档，不随仓发布）
 - 分享卡：`web/og-1200x630.png`（生成脚本 `web/make_og_v3.py`）
 - 静态包：`web/dist-static/`（`python web/build-static.py`）
 - 旧深色版备份：`web/landing-dark-r197.html`（仅本地留档）
