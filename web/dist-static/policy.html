@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>玥玥 · 隐私政策与用户协议</title>
+<style>
+  /* 第40轮 字体/字号/行高/字重严格遵循 part44 五级阶梯(全 px, 禁用 em)：
+     L1 22px / L2 17px / L3 14px / L4 12px / L5 10px;
+     F1 无衬线(UI/正文) / F2 衬线(标题); 字重只用 400/700; 行高 1.25/1.5/1.7/1.9 */
+  html { color-scheme: dark; }
+  html, body { margin: 0; padding: 0; background: #1e182c; color: #e8e2f5; }
+  body { font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif; font-size: 14px; line-height: 1.9; padding: 2px 2px 24px; }
+  h1 { font-family: 'Source Han Serif SC', 'Noto Serif SC', 'STZhongsong', 'SimSun', serif; font-size: 22px; line-height: 1.25; font-weight: 700; color: #d98ba6; margin: 8px 0 8px; }
+  h2 { font-family: 'Source Han Serif SC', 'Noto Serif SC', 'STZhongsong', 'SimSun', serif; font-size: 17px; line-height: 1.25; font-weight: 700; color: #d98ba6; margin: 0; }
+  p, ul, li, td, .kv { font-size: 14px; line-height: 1.9; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  b, strong { font-weight: 700; }
+  a { color: #d98ba6; }
+  .meta { font-size: 12px; line-height: 1.5; color: #a99dd6; margin: 0 0 12px; }
+  .muted { font-size: 12px; line-height: 1.7; color: #a99dd6; }
+  .micro { font-size: 10px; line-height: 1.7; color: #a99dd6; margin: 14px 0 0; }
+  .contact { font-size: 12px; line-height: 1.9; }
+  .tip { font-size: 12px; line-height: 1.9; background: rgba(169,157,214,0.10); border-left: 3px solid #a99dd6; border-radius: 8px; padding: 8px 12px; margin: 10px 0; }
+  .note { font-size: 12px; line-height: 1.9; border: 1px solid rgba(169,157,214,0.26); border-radius: 10px; padding: 10px 12px; margin: 18px 0 0; }
+  .bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+  .bar button { font-family: inherit; font-size: 12px; line-height: 1.5; color: #e8e2f5; background: rgba(169,157,214,0.14); border: 1px solid rgba(169,157,214,0.26); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
+  .bar button:hover { filter: brightness(1.15); }
+  .bar .muted { line-height: 1.5; }
+  details.sec { border-bottom: 1px solid rgba(169,157,214,0.16); padding: 8px 0; }
+  details.sec > summary { cursor: pointer; }
+  details.sec > summary::-webkit-details-marker { color: #a99dd6; }
+  details.sec[open] > summary { margin-bottom: 6px; }
+  .body { padding-left: 14px; }
+  .sep { height: 1px; background: rgba(169,157,214,0.26); margin: 26px 0 18px; }
+  table.store { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  table.store th, table.store td { border: 1px solid rgba(169,157,214,0.26); padding: 6px 8px; text-align: left; vertical-align: top; font-size: 14px; line-height: 1.7; }
+  table.store th { font-size: 12px; line-height: 1.5; font-weight: 700; background: rgba(169,157,214,0.10); }
+  /* 日间主题(与 index.js dayModeOn() 同键同义: body.day) */
+  body.day { background: #fcfaff; color: #2b2938; }
+  body.day h1, body.day h2 { color: #8a5f7d; }
+  body.day .meta, body.day .muted, body.day .micro { color: #6f638a; }
+  body.day a { color: #8a5f7d; }
+  body.day details.sec { border-bottom-color: rgba(141,122,176,0.20); }
+  body.day details.sec > summary::-webkit-details-marker { color: #6f638a; }
+  body.day .tip { background: rgba(141,122,176,0.10); border-left-color: #8a6bb5; }
+  body.day .note { border-color: rgba(141,122,176,0.30); }
+  body.day .bar button { color: #55496e; background: rgba(141,122,176,0.10); border-color: rgba(141,122,176,0.26); }
+  body.day .sep { background: rgba(141,122,176,0.26); }
+  body.day table.store th, body.day table.store td { border-color: rgba(141,122,176,0.26); }
+  body.day table.store th { background: rgba(141,122,176,0.10); }
+
+        /* ===== 第64轮: 键盘焦点可见性 ===== */
+        /* 很多输入控件写了内联 outline:none，浏览器默认焦点环在日间只有 2:1、宽度 1px，
+           键盘用户看不出焦点在哪。这里统一给可见焦点环（暗色主题亮粉、日间深玫瑰），
+           用 !important 压过内联 outline:none，但只在 :focus-visible 时出现，
+           鼠标点击不会出现环。 */
+        :focus-visible {
+            outline: 2px solid #ff9ec4 !important;
+            outline-offset: 2px !important;
+        }
+        body.day :focus-visible {
+            outline-color: #b1456f !important;
+        }
+</style>
+</head>
+<body class="day">
+<h1>玥玥 · 隐私政策</h1>
+<p class="meta">版本 0.3.0-beta.15 ｜ 更新日期 2026-12-01 ｜ 生效日期 2026-12-01 ｜ 适用平台：Windows 桌面版（体验版）</p>
+<div class="bar">
+  <button type="button" id="expandAll">展开全部</button>
+  <button type="button" id="collapseAll">收起全部</button>
+  <span class="muted">共 29 节：隐私政策 17 节 ／ 用户协议 12 节</span>
+</div>
+<details class="sec" id="p1" open>
+  <summary><h2>一 导言与身份</h2></summary>
+  <div class="body">
+    <p>本政策适用于桌面应用「<b>玥玥</b>」（下称「本应用」）。</p>
+    <ul>
+    <li><b>运营主体</b>：个人开发者（独立开发）。</li>
+    <li><b>版本号</b>：0.3.0-beta.15</li>
+    <li><b>更新日期 / 生效日期</b>：2026-12-01</li>
+    <li><b>适用范围</b>：仅在 Windows 桌面端运行的测试版本。本应用没有网页版，也没有移动版。</li>
+    <li><b>联系方式</b>：见第十五节。</li>
+    </ul>
+    <div class="tip">本版本是体验版，数据处理方式可能随版本迭代调整；调整后本页会更新版本号与日期。联系方式见第十五节（QQ群）。</div>
+  </div>
+</details>
+<details class="sec" id="p2" open>
+  <summary><h2>二 一句话概括</h2></summary>
+  <div class="body">
+    <p class="kv">玥玥在你的电脑上运行。<b>你的聊天与记忆存在你自己的电脑上。</b>我们<b>没有服务器</b>，拿不到这些数据。</p>
+    <p class="kv"><b>你的数据由你掌控：</b>本应用不建立云端账户，不把聊天、记忆、设置上传到我们的服务器；它们只保存在本机，查看、删除、恢复出厂都由你操作。下面的第四节只列出「你主动发送时才会离开本机」的少数内容。</p>
+    <p>只有当你发出消息时，这段对话才会被送到<b>你自己配置</b>的模型服务商（例如智谱 AI、DeepSeek）；从对话里提炼记忆的请求也发给同一家服务商。<br><b>为了让「她记得你」成立，每轮请求里还会带上几样从你本机挑出来的东西</b>（第四节第⑨⑩项逐条写明）：本轮挑中的<b>少数几条</b>记忆、你的昵称/生日/年龄段这类标签、暂存在本机的对话摘要、她对你的说话风格偏好；如果你打开了「环境感知」，还有当前前台窗口的<b>标题</b>。<b>整库永远不出本机</b>——只带这轮用得上的那几条。<br><b>另外几类只在特定条件下才会离开</b>：「陪看」会把你选定的那几秒窗口画面帧发给视觉模型；「联网搜索」会把关键词发给搜索引擎（默认关闭，开关关着时就算你让她查也不发）；「对话用于改进（心理画像）」开启后会把最近约 12 条对话发给模型生成画像（默认关闭）；首次使用情绪感知时会下载模型文件（方向是下载，不是上传）；诊断信息只有你亲自点「复制诊断信息」并自行发送才会离开。<b>陪看、联网搜索、对话画像、环境感知都需要你先主动点击或开启</b>（后三项默认关闭，随时可关）。<br><b>不会离开的东西</b>：你的整本记忆库、这轮没被挑中的记忆、成就与关系进度、紧急联系人、你填的 API Key、录音、剪贴板、其他程序的画面（除非你主动点了陪看）。<br>除此之外，没有任何内容离开这台电脑。</p>
+  </div>
+</details>
+<details class="sec" id="p3">
+  <summary><h2>三 只在本机、不出设备的数据</h2></summary>
+  <div class="body">
+    <p>下面这些数据全部保存在你自己的电脑上，不会上传到我们这里（我们没有可以接收它们的服务器）：</p>
+    <table class="store">
+    <tr><th style="width:38%">数据</th><th style="width:62%">存在哪里</th></tr>
+    <tr><td>聊天记录</td><td>本机 localStorage，随应用数据目录（userData）保存</td></tr>
+    <tr><td>记忆条目（她记住的事）</td><td>本机 IndexedDB 数据库 <b>YueyueMemoryDB_v3</b></td></tr>
+    <tr><td>成就与成长记录</td><td>本机 localStorage ＋ userData 目录下的 achievements.json</td></tr>
+    <tr><td>与她的关系进度</td><td>本机 localStorage</td></tr>
+    <tr><td>你填写的 API Key</td><td>userData 目录，由操作系统级加密保存（见第五节）</td></tr>
+    <tr><td>本机使用统计（可关闭）</td><td>本机 localStorage，只记事件名＋次数＋日期</td></tr>
+    <tr><td>标签 / 昵称 / 生日 / 年龄段</td><td>本机 localStorage</td></tr>
+    <tr><td>紧急联系人（可选，你自己填的）</td><td>本机 localStorage；不填就不存在</td></tr>
+    <tr><td>主题、背景、音量等偏好</td><td>本机 localStorage</td></tr>
+    <tr><td>对话摘要（暂存）</td><td>本机 localStorage</td></tr>
+    </table>
+    <p class="muted">说明：以上数据的<b>原件与全部内容</b>都只在这台电脑上，不是「先上传、再存回来」。<b>唯一例外</b>：每次你发消息时，应用会从记忆里<b>挑出少数几条</b>随这轮请求带给模型服务商（挑多少、带什么，见第四节第⑨项）——没被挑中的仍然只在本机，整库不会离开这台电脑。</p>
+  </div>
+</details>
+<details class="sec" id="p4">
+  <summary><h2>四 你主动发送时会离开本机的内容（只有这些）</h2></summary>
+  <div class="body">
+    <p>本节是整份政策最重要的部分。下面每一类都会写清<b>它去哪里、为什么去</b>。</p>
+    <ul>
+    <li><b>① 你发出的对话正文 → 你自己配置的模型服务商。</b>用途是生成她的回复。你填写的服务商可以是智谱 AI、DeepSeek 等，具体取决于你在设置里填的地址与 Key。这段内容<b>不经过本项目的任何服务器</b>（本项目没有服务器）。</li>
+    <li><b>② 记忆提取请求 → 同上。</b>用途是从对话里提炼值得记住的事。发送的是<b>在本机切好的对话片段</b>，服务商返回提炼结果后写回本机。</li>
+    <li><b>③ 陪看时的窗口画面帧 → 同上。</b>只有你主动点击「陪我看」并选定一个窗口后才会发生。画面帧只用于本轮请求，<b>不在本机落盘保存</b>。</li>
+    <li><b>④ 联网搜索的关键词 → 搜索引擎（经由你的模型服务商代搜）。</b>该功能<b>默认关闭</b>；开关关着的时候，即使你对她说「帮我查一下……」，这句话也<b>不会</b>被发出去搜，她只会提示你开关还关着。只有你自己把开关打开、并且确实触发了一次搜索，这段关键词才会发出。</li>
+    <li><b>⑤ 对话画像请求 → 你自己配置的模型服务商。</b>该功能<b>默认关闭</b>，只有你在「⚙️ 设置 → 对话用于改进」里手动开启后，才会把最近约 12 条对话发给模型生成一段画像；<b>生成的画像只存在本机</b>，不用于训练任何模型，随时可关。</li>
+    <li><b>⑥ 诊断信息 → 只在你亲自点击「复制诊断信息」并自行粘贴发送时</b>才会离开本机。复制内容<b>不含聊天内容与 API Key</b>。</li>
+    <li><b>⑦ 首次使用情绪感知时的模型下载 → 方向是下载。</b>把模型文件下载到本机，<b>不是上传</b>你的任何数据。</li>
+    <li><b>⑧ 紧急联系人 → 不离开本机。</b>这一项不会发送给模型服务商、不会出现在诊断信息里，本软件没有自动联系第三方的功能，也无法替你联系任何人。</li>
+    <li><b>⑨ 从你本机记忆里挑出来的几条 → 你自己配置的模型服务商。</b>这是「她记得你」唯一的技术办法：不发，她就不知道你们之前说过什么。每次对话<b>最多</b>带：核心记忆 32 条、高权重记忆 12 条、低权重印象 12 条、其他事实 10 条、最近抽的签 2 条、最近一起看过的视频摘要（每条最多 160 字）；此外还有你的昵称、生日、年龄段这类标签，暂存在本机的对话摘要，她对你的说话风格偏好，以及<b>关系阶段（阶段名）、相识天数、总对话轮数和对应阶段的陪伴引导</b>。<b>这些是每轮对话都会带的，没有开关</b>——关掉就等于她失忆，所以这里如实写明而不是藏起来。带出去的是「这轮用得上的那几条」，<b>整库永不出本机</b>；从没被挑中的记忆、感受类记忆（不进日常对话）、成就与关系进度、紧急联系人，都不在这份请求里。</li>
+    <li><b>⑩ 「环境感知」打开时的前台窗口标题 → 同上。</b>只有你在她那边把「环境感知」打开后才读取，而且<b>只读标题、不读窗口里的内容</b>；它<b>每次启动都会重置为关闭</b>，需要时你自己再打开。你也可以直接告诉她你在用什么程序——那是你自己说的，不算她偷看。</li>
+    <li><b>⑪ 如果你在「展台 / 局域网」环境下使用 → 见第十六节。</b>那种情况下，这台机器的管理员会配置一个转发程序，你发出的每句话、以及上面⑨⑩中的内容，会先经过它、再发给模型服务商。</li>
+    </ul>
+    <div class="tip">我们不把这些数据转存到任何「我们自己的位置」，因为我们没有这样的位置。你在第三方服务商处的数据保留与使用规则，由你与该服务商之间的协议约定，我们无法代为控制；但<b>我们不会把整本记忆库、成就、紧急联系人、API Key 交出去</b>，也不会为了「让她更懂你」而在后台偷偷多发——上面第⑨项就是我们能做到的极限，写在这里供你核对。</div>
+  </div>
+</details>
+<details class="sec" id="p5">
+  <summary><h2>五 数据存在哪里（技术细节）</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>localStorage</b>：Electron 渲染进程的本地存储，随应用数据目录（userData）保存。</li>
+    <li><b>IndexedDB</b>：库名 <b>YueyueMemoryDB_v3</b>（版本 4）。<b>这个库名不会被改名</b>——改名等于丢掉你已有的记忆。</li>
+    <li><b>API Key</b>：由主进程用系统级加密（Electron safeStorage / Windows DPAPI）加密后保存为 userData 目录下的文件，<b>不以明文保存</b>。应用界面不会把 Key 显示出来，日志里也不会打印它。</li>
+    <li><b>成就等元数据</b>：userData 目录下的 achievements.json。</li>
+    <li><b>崩溃日志</b>：userData 目录下的 app-crash.log，仅在你遇到崩溃时生成，用于排查问题。调试日志（ai-debug.log）在每次启动时会被删除。</li>
+    <li><b>数据目录的具体位置</b>：见「⚙️ 设置 → 关于玥玥」里的「数据目录」一行。</li>
+    </ul>
+    <p>本应用<b>没有账号体系，也没有跨设备同步</b>：以上数据只属于这台电脑上的这个系统账户。</p>
+  </div>
+</details>
+<details class="sec" id="p6">
+  <summary><h2>六 数据怎么用</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>生成回复</b>：把你这轮对话发给你配置的模型服务商。</li>
+    <li><b>记忆提取</b>：在本机切好片段 → 送模型 → 把提炼结果写回本机 IndexedDB。</li>
+    <li><b>深度思考（可选开关）</b>：同样是发给你配置的服务商，用途是让回复更完整。</li>
+    <li><b>情绪识别</b>：本机模型，8 类情绪，<b>不联网</b>。</li>
+    <li><b>语音合成与语音识别</b>：在本机完成，<b>不联网</b>（需要另行下载本机语音组件）。</li>
+    <li><b>未成年人保护</b>：如果你选择的年龄段是「未满 14 岁」「14–17 岁」，或没有选择，程序会在每次请求中附加未成年人保护约束。</li>
+    <li><b>本机使用统计</b>：只记事件名＋次数＋日期，用于让你自己看到自己的使用情况，<b>不上传</b>。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p7">
+  <summary><h2>七 未成年人</h2></summary>
+  <div class="body">
+    <ul>
+    <li>本应用<b>目前暂不向未满 18 周岁的用户开放</b>（低年龄段版本正在研发中）。</li>
+    <li>首次启动时<b>必须先如实选择年龄段</b>，这一步不能跳过。</li>
+    <li>选择「<b>14–17 岁</b>」或「<b>未满 14 岁</b>」时，应用会显示「低年龄段版本正在研发中」并<b>停在说明页、不进入主界面</b>（不写入年龄档位，也不收集任何数据）；说明页只有一个「返回重新选择」，没有进入按钮，你可以直接关掉应用。</li>
+    <li>如果你在旧版本中已经选择了未成年人档位，新版本会显示同一说明并阻止进入。</li>
+    <li>未选择、或数据异常：仍按<b>未成年人最保守</b>的方式处理，不会进入主界面。</li>
+    <li>我们不收集未成年人的聊天、记忆或联系方式；如果你误选并已产生本机数据，可删除应用的数据目录。</li>
+    <li>本应用不提供虚拟亲属、虚拟伴侣等虚拟亲密关系服务。</li>
+    <li>年龄档位只保存在本机；如需更正，请在设置中操作。</li>
+    <li>如果你是未成年人的监护人，需要删除相关数据时，请按第八节的方式操作，或按第十五节联系我们。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p8">
+  <summary><h2>八 你的权利（每一栏都给出应用内操作路径）</h2></summary>
+  <div class="body">
+    <table class="store">
+    <tr><th style="width:22%">权利</th><th style="width:78%">在应用里怎么操作</th></tr>
+    <tr><td>查阅</td><td>「⚙️ 设置 → 复制诊断信息」可看到数据概况；聊天与记忆在主界面的「记忆本」里逐条查看。</td></tr>
+    <tr><td>更正</td><td>「⚙️ 设置」里可改昵称、生日、年龄段；标签在「标签」面板里调整。</td></tr>
+    <tr><td>导出</td><td>记忆本 →「📤 导出 JSON」；本机使用统计 → 功能地图「❓」→ 本机使用统计 →「导出」。</td></tr>
+    <tr><td>删除（单条）</td><td>记忆本里逐条删除。</td></tr>
+    <tr><td>删除（统计）</td><td>功能地图「❓」→ 本机使用统计 →「清除」。</td></tr>
+    <tr><td>删除（全部）／撤回同意</td><td>「⚙️ 设置 → 🗑️ 恢复出厂设置」。<b>注意：这会清除全部本机数据，包括设置、API Key 与紧急联系人。</b></td></tr>
+    <tr><td>撤回单项同意</td><td>环境感知：每次启动都会重置为「关闭」；联网搜索：菜单里关闭；本机使用统计：设置里关闭；陪看：不点击即不触发。</td></tr>
+    <tr><td>注销账号</td><td><b>不适用</b>——本应用没有账号体系。</td></tr>
+    </table>
+    <div class="tip"><b>如实说明目前还缺什么</b>：现在还没有「只删掉全部聊天与记忆、但保留设置与 Key」的一键操作，也还没有把全部本机数据一次性导出的功能。需要时请使用「恢复出厂设置」，或按第十五节联系我们。</div>
+  </div>
+</details>
+<details class="sec" id="p9">
+  <summary><h2>九 数据保留与安全</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>保留多久</b>：由你决定。本应用不设自动过期，也不会替你删。</li>
+    <li><b>卸载不会自动删除数据</b>：卸载程序后，userData 目录里的聊天、记忆与设置仍然留在本机。要彻底清除，请在卸载<b>之前</b>先执行「设置 → 恢复出厂设置」。</li>
+    <li><b>安全措施</b>：API Key 使用系统级加密（DPAPI）保存；不引入账号、云同步或远程备份；应用内一切网页权限请求（摄像头、麦克风、定位等）默认拒绝。</li>
+    <li><b>我们做不到的（如实说明）</b>：本机数据的安全最终取决于这台电脑本身的安全。请为你的电脑设置登录密码；如果这台电脑被别人使用，你的聊天与记忆也会被其看到。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p10">
+  <summary><h2>十 我们不做的事</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>不把聊天与整本记忆上传到我们自己的服务器</b>——本应用没有服务器可以接收它们，聊天与记忆都存在你这台电脑上。为了让她开口说话、并且记得你们之前说过什么，你的消息会连同一小段从本机记忆里挑出来的内容，发送给<b>你自己在设置里配置的模型服务商</b>（例如 DeepSeek、智谱）——这是「会说话 + 会记得」本身必需的两件事，第四节第⑨项写清了带哪些、带多少。</li>
+    <li><b>可选功能会额外出网，开启前都会先说明</b>：①「对话用于改进（心理画像）」默认关闭，开启后会把最近约 12 条对话发给模型生成画像；②「陪看」会把你选定的那几秒窗口画面帧发给视觉模型，让她能看见你在玩什么（首次使用前会先弹一次说明）；③「联网搜索」默认关闭，开启后会把关键词发给搜索引擎；④「环境感知」默认关闭、每次启动重置，开启后只读前台窗口的<b>标题</b>并随消息发出。这四项都在你自己的主动操作下才会发生，<b>都不用于训练模型</b>，随时可关。</li>
+    <li>不做账号体系：不需要手机号、邮箱，也不需要实名信息。</li>
+    <li>不投放广告、不推送通知、不设红点催促。</li>
+    <li>不向任何第三方出售、出租或共享你的数据。</li>
+    <li><b>没有自动联系第三方的功能；受技术条件与隐私限制，无法替你联系任何人</b>；这一项只在本机保存，不会发送给模型服务商，也不会出现在诊断信息里。</li>
+    <li><b>不把你的任何数据用于训练模型</b>（当前版本没有这个功能）。</li>
+    <li>不用你的情绪数据做任何「让你多留一会儿」的设计。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p11">
+  <summary><h2>十一 本机使用统计（可关闭）</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>记什么</b>：事件名、次数、日期（如「今天发过几条消息」「打开过帮助页」）。<b>不记聊天内容、不记你的名字、不记 API Key、不记窗口标题。</b>如实补充几项容易忽略的：①首次启动的时间（只存一条）；②「哪天哪一分钟里有对话在进行」（分钟粒度的活跃记录，用于本地统计页的「活跃时长」，不记内容）；③模型档位切换的前后档名；④第一次发消息距首次启动过了多少分钟。这些同样只写在本机。</li>
+    <li><b>默认状态</b>：开启。可随时在「⚙️ 设置 → 本地统计(匿名)」里关闭。</li>
+    <li><b>查看 / 导出 / 清除</b>：功能地图「❓」→「本机使用统计」卡片 →「刷新 / 导出 JSON / 清除」。</li>
+    <li><b>它不去任何地方</b>：统计只写在本机，我们看不到。</li>
+    <li><b>对话画像（默认关闭）</b>：只有你在「⚙️ 设置 → 对话用于改进」里手动开启后，应用才会把最近一小段对话发给模型，生成一段只存在本机的心理画像；随时可关。它<b>不用于训练任何模型</b>，也不会上传到我们这里。</li>
+    <li><b>风险等级留痕（只记等级）</b>：当模型判断这一轮情绪分量很重时，应用会在本机记下「时间 + 等级（2/3）」，<b>不记你的原话、不记聊天内容</b>，用于排查误判与保护逻辑；它不会通知任何人。</li>
+    <li><b>另外两个小文件</b>：①userData 目录下的 <b>tts-calib.json</b>——只存一段语音合成速度（毫秒）与推荐的并行档位、校准时间，用于下次启动少试错，<b>不含任何你说过的话、不含你的声音</b>；②同意记录：你点过「我已阅读并同意」这件事存在本机，只存一个「是」，不存时间以外的任何信息（若你选择「不同意」，应用会退出，不写这个标记）。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p12">
+  <summary><h2>十二 麦克风、屏幕与窗口</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>麦克风与语音输入</b>：<b>本次启动第一次</b>按语音按钮时，应用会弹一个确认框问你同不同意用麦克风（「允许（这次启动有效）」/「不允许」），选完才继续；<b>重启应用会重新问</b>，不会一次同意、永久有效。语音识别<b>在本机完成</b>，录音不保存、不上传；转成文字后音频即丢。</li>
+    <li><b>陪看（可选）</b>：只在你主动点击「陪我看」并选定窗口后才开始；它会截取少量画面帧，随本轮请求发给你配置的模型服务商。画面帧<b>不在本机保存</b>。</li>
+    <li><b>环境感知（可选，默认关闭）</b>：<b>每次启动都会重置为关闭</b>，需要时由你手动打开。</li>
+    <li>应用内的网页权限请求<b>默认全部拒绝</b>；唯一的例外是上面那个麦克风确认框——它由应用自己弹、你点了「允许」才放行本次启动的录音权限。<b>摄像头、屏幕录制、定位、通知等其他所有权限一律拒绝</b>，代码里没有给它们留放行口。需要用到某项能力时，也总是由你在界面上主动触发。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p13">
+  <summary><h2>十三 第三方组件与模型署名</h2></summary>
+  <div class="body">
+    <p>本应用使用了以下开源组件与本机模型，版权归各自作者所有：</p>
+    <ul>
+    <li><b>语音识别</b>：SenseVoice / FunASR</li>
+    <li><b>语音合成</b>：GPT-SoVITS / IndexTTS / Qwen3-TTS</li>
+    <li><b>文本向量</b>：bge-small-zh-v1.5</li>
+    <li><b>推理运行时</b>：ONNX Runtime、Transformers.js</li>
+    <li><b>应用框架</b>：Electron（MIT 许可）</li>
+    </ul>
+    <p>你在设置里配置的大模型服务（智谱 AI、DeepSeek 等）由对应服务商提供，其服务条款与隐私规则由该服务商负责。</p>
+    <p><b>关于首次下载</b>：情绪感知用到的模型文件随安装包一起分发；个别版本在缺少缓存时会从网上取一次，直连不通时改用国内镜像 <b>hf-mirror.com</b> 重试。<b>这个方向永远是「下载到本机」，不会把你的任何内容传上去</b>。</p>
+    <p class="muted">如实说明：部分模型的商用与再分发条款仍在逐条核实中，公开发布前会补齐；许可文件随安装目录分发的做法也仍在确认中。</p>
+  </div>
+</details>
+<details class="sec" id="p14">
+  <summary><h2>十四 本政策的变更</h2></summary>
+  <div class="body">
+    <ul>
+    <li>政策更新时，我们会修改本页顶部的<b>版本号与更新日期</b>。</li>
+    <li>更新随新版本程序一同发布，本页在应用内可以随时打开查看。</li>
+    <li>如果更新涉及你的权利或数据处理方式的实质变化，我们会在新版本的说明中写清变更内容。</li>
+    <li>如果你不同意更新后的政策，请停止使用并卸载；继续使用即表示你接受更新后的政策。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p15">
+  <summary><h2>十五 投诉与联系</h2></summary>
+  <div class="body">
+    <p><b>响应时限：我们会在收到你的反馈后 15 日内完成处理并答复。</b>情况复杂需要更长时间的，我们会先告知你进展。（这一时限是我们参照《电信和互联网用户个人信息保护规定》第十二条的要求自行设定的承诺。）</p>
+    <p><b>处理流程</b>：受理 → 15 日内答复 → 如需你补充信息，我们会先说明需要什么。</p>
+    <p><b>联系方式</b>：</p>
+    <div class="contact" id="contactStageA">本项目为个人开发者的体验版（v0.3.0-beta.15），联系渠道：QQ群 1002686604（问题反馈、隐私请求、安装问题）。</div>
+    <div class="contact" id="contactStageB" style="display:none;">联系渠道：<b id="contactValue">—</b><br><span class="muted">在应用内可通过「⚙️ 设置 → 关于玥玥」复制这个联系方式。</span></div>
+    <p class="muted">如果你未满 18 周岁，请不要使用本应用。涉及未成年人数据的请求，请由监护人联系我们。涉及个人信息权利的请求（查阅、更正、删除、撤回同意），也请通过上面的渠道提出。</p>
+  </div>
+</details>
+<details class="sec" id="p16">
+  <summary><h2>十六 展台 / 局域网模式（借用别人的电脑时看这一节）</h2></summary>
+  <div class="body">
+    <p>如果你是在展台、体验机或别人家的电脑上打开玥玥，这份政策里有几件事跟你有关：</p>
+    <ul>
+    <li><b>这台机器上会有别人留下的东西</b>：同一台电脑上的其他使用者可能留下过他们的聊天与记忆。请不要用自己的真实姓名、联系方式、住址等去聊。</li>
+    <li><b>转接问题</b>：展台上通常由这台机器的管理员配置一个本机转发程序（局域网内的一小段服务），你发出的消息会先经过它、再发到模型服务商；管理员在技术上能看到经过这台机器的内容。<b>这不是我们收集的，我们也拿不到</b>；但如果你在意，请不要在展台上说私人的事。</li>
+    <li><b>模型钥匙由管理员配置</b>：展台上的钥匙不是你的，你发出的内容会算在管理员配置的服务商账号下。</li>
+    <li><b>年龄门仍然有效</b>：每一台新机器首次打开都会先问年龄段；未满 18 周岁的用户仍然不能使用。</li>
+    <li><b>不要在里面留个人信息</b>：包括真实姓名、学校、单位、住址、身份证号、银行卡与密码。「她记住你」这件事在展台上并不属于你一个人。</li>
+    <li><b>想彻底清掉自己留下的痕迹</b>：请让管理员按第八节的方式「恢复出厂设置」，或直接删除这台机器上应用的数据目录。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="p17">
+  <summary><h2>十七 生效与版本</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>当前版本</b>：0.3.0-beta.15</li>
+    <li><b>更新日期</b>：2026-12-01　<b>生效日期</b>：2026-12-01</li>
+    <li><b>本次变更</b>：<b>把「哪些内容会随每轮对话发给你配置的模型服务商」写实</b>——新增第四节第⑨项（本轮挑中的少数记忆、昵称/生日/年龄段标签、暂存对话摘要、说话风格偏好，并写明上限条数与「整库不出本机」）、第⑩项（环境感知只读前台窗口标题、每次启动重置）、第⑪项（展台/局域网下会经过本机转发程序）；第三节「从来没有离开过这台电脑」的旧说法作废，改为「原件只在本机，唯一例外是每轮挑出的少数几条」；第二节、第十节同步改写。另：第十一节补上统计里的首次启动时间、分钟粒度活跃记录、模型档切换、校准文件与同意记录；第十二节写明麦克风改为<b>本次启动第一次使用时弹框询问</b>（摄像头、录屏、定位等仍一律拒绝）；第十三节补上模型下载方向与国内镜像；新增<b>第十六节 展台/局域网模式</b>；第七节未成年人说明改为与代码一致（停在说明页、不进主界面）。</li>
+    <li><b>历史版本</b>：体验版暂不提供历史版本存档；每个版本的文本随程序一同分发，应用内可随时查看当前版本。</li>
+    </ul>
+  </div>
+</details>
+<div class="sep"></div>
+<h1>玥玥 · 用户协议</h1>
+<p class="meta">版本 0.3.0-beta.15 ｜ 更新日期 2026-12-01 ｜ 生效日期 2026-12-01 ｜ 适用平台：Windows 桌面版（体验版）</p>
+<details class="sec" id="a1">
+  <summary><h2>一 协议主体与接受</h2></summary>
+  <div class="body">
+    <p>本协议是你与「玥玥」的开发者（<b>个人开发者</b>，独立开发，下称「我们」）之间，就使用本应用达成的约定。协议版本 0.3.0-beta.15，自 2026-12-01 起生效。</p>
+    <p><b>接受方式</b>：首次进入应用时，你需要在下方的同意框里勾选「我已阅读并同意《隐私政策》与《用户协议》」，才能进入主界面。<b>不勾选则无法进入。</b></p>
+    <p>如果你不同意本协议，请不要勾选，也不要使用本应用。</p>
+  </div>
+</details>
+<details class="sec" id="a2">
+  <summary><h2>二 服务性质（重要，请先读这一节）</h2></summary>
+  <div class="body">
+    <ul>
+    <li><b>玥玥是一个 AI 程序，不是真人。</b>她没有意识、没有感情、没有身体。她在界面里说的话，以及她的「心声」「心情」「记忆」，全部由程序生成。</li>
+    <li><b>本应用的定位是「朋友 / 玩伴」，不是伴侣。</b>我们不提供恋爱模拟、虚拟恋人、虚拟亲属服务，也<b>不支持、不建议</b>你把她当作伴侣或家人来依赖。</li>
+    <li>我们明确禁止把玥玥当作真人：不得向任何人主张她是真人；不得用她的输出冒充真人身份进行欺骗、诈骗或取得他人信任。</li>
+    <li>她不会、也不应该替代你与现实中的家人、朋友和专业人士的关系。</li>
+    </ul>
+    <div class="tip">本应用的 AI 标识方式：① 引导页首屏写有「我不是真人，也永远不会假装自己是真人」；②「设置 → 关于玥玥」里写明她是 AI 程序、记忆与心声由程序生成；③ 功能地图的常见问题里写明「她的声音由本机 AI 语音合成模型实时生成（不是真人录音）」。</div>
+  </div>
+</details>
+<details class="sec" id="a3">
+  <summary><h2>三 AI 生成内容的提示与准确性免责</h2></summary>
+  <div class="body">
+    <ul>
+    <li>她的回复由大语言模型实时生成，<b>可能不准确、不完整，也可能完全编造</b>。</li>
+    <li>她<b>可能「记错」</b>你说过的话：她的记忆是程序提取的片段，会出现偏差、遗漏或混淆。<b>请不要把她的话当作事实依据。</b></li>
+    <li>涉及医疗、法律、金融、人身安全等重要决定时，请咨询有资质的专业人士，不要依赖她。</li>
+    <li>她的「情绪」是程序生成的表现，不代表任何真实状态——她没有真实状态。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a4">
+  <summary><h2>四 你需要自备的部分与费用</h2></summary>
+  <div class="body">
+    <ul>
+    <li>玥玥本身<b>不含大模型能力</b>。要和她聊天，你需要自行准备第三方大模型服务的 API Key，并在设置里填写。</li>
+    <li>你与该服务商之间的费用、可用性与数据处理规则，由你与服务商的协议约定，与我们无关。</li>
+    <li>本机语音合成、情绪识别、桌宠属于<b>可选组件</b>，需要额外下载，下载后在本机运行。</li>
+    <li><b>本测试版完全免费，没有任何收费项目，也没有内购、订阅或付费墙。</b>我们不会向你收取任何费用。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a5">
+  <summary><h2>五 使用限制（含未成年人规则）</h2></summary>
+  <div class="body">
+    <p>你不得：</p>
+    <ul>
+    <li>利用本应用从事违反法律法规或公序良俗的行为；</li>
+    <li>生成或传播针对真实人物的诽谤、骚扰、色情、暴力内容；</li>
+    <li><b>把她的输出当作真人言论</b>用于欺骗、诈骗或误导他人；</li>
+    <li>破解、反编译后分发本应用，或把它当作自己的产品分发。</li>
+    </ul>
+    <p><b>未成年人规则</b>：</p>
+    <ul>
+    <li>本应用<b>目前暂不向未满 18 周岁的用户开放</b>；首次启动必须如实选择年龄段。</li>
+    <li>选择「14–17 岁」或「未满 14 岁」时，应用会提示暂不开放并退出，无法进入主界面。</li>
+    <li>请勿冒用成年人身份使用本应用；由此产生的后果由使用者及其监护人承担。</li>
+    <li>本应用不提供虚拟亲属、虚拟伴侣等虚拟亲密关系服务。</li>
+    <li>年龄档位保存在本机；如需更正，请在设置中操作。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a6">
+  <summary><h2>六 不替代专业心理帮助</h2></summary>
+  <div class="body">
+    <ul>
+    <li>玥玥<b>不是</b>心理医生、精神科医生、医生、律师或任何专业顾问。她说的话<b>不构成专业建议、诊断或治疗</b>。</li>
+    <li><b>本服务不提供心理治疗。</b>如果你正处于严重情绪困扰之中，请立即联系专业人士或拨打下面的电话。</li>
+    <li><b>12356</b> —— 全国心理援助热线（国家卫生健康委员会）</li>
+    <li><b>12355</b> —— 青少年服务台（共青团中央），面向青少年</li>
+    <li><b>紧急情况请拨打 120（急救）或 110（报警）</b>——如果你有自伤、自杀风险，或正面临人身危险。</li>
+    <li><b>紧急联系人（可选）</b>：你可以在设置里填写一个你信任的人。它只保存在本机，<b>本软件没有自动联系第三方的功能，也无法替你联系 TA</b>，也不会把它发送给模型服务商或写入诊断信息。</li>
+    </ul>
+    <div class="tip">她无法替你求助：她不能打电话、不能联系任何人、也不能在你危险时通知别人。<b>如果你需要帮助，请自己拨出这个电话。</b></div>
+  </div>
+</details>
+<details class="sec" id="a7">
+  <summary><h2>七 服务变更、中止与终止</h2></summary>
+  <div class="body">
+    <ul>
+    <li>你可以随时停止使用并卸载本应用，无需通知我们。</li>
+    <li>测试版阶段，功能可能随时新增、变更或中止，也可能出现不稳定或不可用。</li>
+    <li><b>卸载不会自动删除你的本地数据</b>：卸载后 userData 目录里的聊天、记忆与设置仍然留在本机。要彻底清除，请在卸载前先执行「设置 → 🗑️ 恢复出厂设置」。</li>
+    <li>如果我们决定停止维护本应用，会提前在本页与版本说明中告知，并说明数据如何处置。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a8">
+  <summary><h2>八 退出互动机制（这是你的权利，且已实现）</h2></summary>
+  <div class="body">
+    <ul>
+    <li>任何时候，只要你对她说「<b>退出</b>」「<b>停止</b>」「<b>不要再说</b>」「别说了」「让我静静」等明确的停止指令，她会<b>立刻停止</b>——不追问、不挽留、不劝导。</li>
+    <li>这个约束<b>只写在本次会话内</b>（程序关闭即失效），<b>不会写进她的长期记忆</b>，也不会影响你下次使用。</li>
+    <li>文字与语音两种方式都适用。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a9">
+  <summary><h2>九 知识产权与开源署名</h2></summary>
+  <div class="body">
+    <ul>
+    <li>角色形象「玥玥」、界面、剧情文本与程序代码的权利归开发者所有。</li>
+    <li>本应用使用的第三方开源组件与模型归各自作者所有，清单见《隐私政策》第十三节。</li>
+    <li>你在使用过程中产生的对话内容与记忆，属于你自己的数据。</li>
+    <li><b>闭源核心（含灵魂文件、提示词编排、部分主程序代码）不随开源仓库公开。</b>未经授权解密、提取、复制、再分发，属于侵权行为，并可能违反《著作权法》；相关文件内含唯一构建水印，可追溯来源，开发者保留证据并依法追究。</li>
+    <li>开源部分按 AGPL-3.0 授权；闭源部分不因加密、混淆或打包方式改变权利归属。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a10">
+  <summary><h2>十 免责声明与责任限制</h2></summary>
+  <div class="body">
+    <ul>
+    <li>本应用当前为<b>测试版</b>，按「现状」提供。我们不承诺它能稳定运行、不出错，也不承诺它适合你的特定用途。</li>
+    <li>在法律允许的范围内，我们不对使用本应用造成的间接损失承担责任。</li>
+    <li><b>请自行备份重要数据</b>：本应用的数据全部存在这台电脑上，电脑损坏、系统重装或误删都会导致数据永久丢失，我们无法帮你恢复。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a11">
+  <summary><h2>十一 争议解决与适用法律</h2></summary>
+  <div class="body">
+    <ul>
+    <li>本协议适用<b>中华人民共和国法律</b>。</li>
+    <li>因本协议产生的争议，双方应先友好协商；协商不成的，提交开发者所在地有管辖权的人民法院解决。</li>
+    </ul>
+  </div>
+</details>
+<details class="sec" id="a12">
+  <summary><h2>十二 协议变更与生效</h2></summary>
+  <div class="body">
+    <ul>
+    <li>协议更新时，我们会修改本页顶部的版本号与更新日期。</li>
+    <li>更新随新版本程序一同发布，本页在应用内可以随时查看。</li>
+    <li>如果你不同意更新后的协议，请停止使用并卸载；继续使用即表示你接受更新后的协议。</li>
+    <li>本协议自 <b>2026-12-01</b> 起生效。</li>
+    </ul>
+  </div>
+</details>
+<div class="note"><b>注记</b>：独立开发，运营主体为个人开发者。正式公开发布前，须更新为合法主体名称并重新声明生效日期。</div>
+<p class="micro">本页可在应用内随时打开：「⚙️ 设置 → 隐私政策与用户协议」、「更多菜单 → 隐私政策与用户协议」、首次启动的引导页，以及功能地图「❓」的常见问题。</p>
+<script src="config.js"></script>
+<script>
+(function () {
+  // 昼夜模式：与 index.js 的 dayModeOn() 同源同键（localStorage.yueyue_day_mode === "1"）
+  function dayModeOn() { return true; } /* 站点版固定日间 */
+  function applyDayMode() {
+    var d = dayModeOn();
+    document.body.classList.toggle("day", d);
+    document.documentElement.style.colorScheme = d ? "light" : "dark"; // 滚动条随主题
+  }
+  applyDayMode();
+
+  var secs = document.querySelectorAll("details.sec");
+  var bExp = document.getElementById("expandAll");
+  var bCol = document.getElementById("collapseAll");
+  if (bExp) bExp.addEventListener("click", function () { for (var i = 0; i < secs.length; i++) secs[i].open = true; });
+  if (bCol) bCol.addEventListener("click", function () { for (var i = 0; i < secs.length; i++) secs[i].open = false; });
+
+  // 联系方式两段式：CONTACT 为空 -> 阶段 A 文案；填值 -> 渲染「联系开发者：<值>」
+  var contact = (window.APP_CONFIG && window.APP_CONFIG.CONTACT) || "";
+  var elA = document.getElementById("contactStageA");
+  var elB = document.getElementById("contactStageB");
+  var elV = document.getElementById("contactValue");
+  if (contact) {
+    if (elA) elA.style.display = "none";
+    if (elB) elB.style.display = "block";
+    if (elV) elV.textContent = contact;
+  }
+
+  // 与父页同步：主题 + 联系方式（复制按钮一律放父页：iframe 内 clipboard.writeText 必被拒）
+  var host = (window.parent && window.parent !== window) ? window.parent : null;
+  function report() {
+    if (!host) return;
+    try { host.postMessage({ type: "yueyue-policy-theme", day: dayModeOn() }, "*"); } catch (e) {}
+    try { host.postMessage({ type: "yueyue-policy-contact", contact: contact }, "*"); } catch (e) {}
+  }
+  report();
+  window.addEventListener("message", function (ev) {
+    var d = ev && ev.data;
+    if (!d || d.type !== "yueyue-policy-day") return;
+    document.body.classList.toggle("day", !!d.day);
+    document.documentElement.style.colorScheme = d.day ? "light" : "dark";
+  });
+})();
+</script>
+</body>
+</html>
