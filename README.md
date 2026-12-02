@@ -42,12 +42,12 @@
 
 ## 宣传页
 
-![玥玥宣传页 · 纸上版](web/og-1200x630.png)
+![玥玥分享卡](web/og-1200x630.png)
 
-线上：https://magnificent-gaufre-629323.netlify.app/ （纸上版待 Netlify 更新）  
+线上：https://magnificent-gaufre-629323.netlify.app/  
 源文件：[web/landing.html](web/landing.html) · 设计说明：[web/PROMO-DESIGN.md](web/PROMO-DESIGN.md)
 
-2026-12-02 重做：暖白纸、暖墨、赭色主色；不用霓虹渐变，不写「网页能聊天」。
+2026-12-02 按老板意见回到上一版深空设计，只更新 beta.15 数据；纸上版不采用。
 
 ---
 
