@@ -1,6 +1,30 @@
 # 更新日志
 
-当前版本：**0.3.0-beta.16**（2026-12-02）
+当前版本：**0.3.0-beta.17**（2026-12-02）
+
+## 0.3.0-beta.17 — 2026-12-02
+
+### 新增
+- **应用内自动更新（electron-updater + GitHub Releases）**：只在打包版工作；启动 12 秒后检查一次，每 6 小时一次，也可从「小世界 → 检查更新」手动触发。只提示，`autoDownload=false`、`autoInstallOnAppQuit=false`，下载与「重启并更新」都由用户点，不偷偷装。
+- 更新状态写入 `userData/update.log`；自动检查失败只记录、不弹横幅，手动检查才提示。
+- 检查加 20 秒超时；下载完成后走静默安装（`--updated /S --force-run`），退出前先清理子进程；已在本机用本地 feed 做过一次完整链路验证（检查→下载→安装→重启）。
+
+### 修复
+- **「指定观察窗口」列表被压扁**：行内加 `flex: 0 0 auto`，每行恢复 50px（标题 + 进程名两行），列表最高 240px 可滚动；底部按钮加 `flex-wrap` 与 `white-space: nowrap`，不再竖排/裁切。
+- **点列表里的窗口即确认**：点击行直接 `applyWatchTarget` 并关闭弹窗，不再需要额外点「告诉她」；手动输入窗口名的路径保留。
+- **宠物窗长期陪看不同步**：大对话框现在处理 `bubble` 广播，小窗每句都会同步到聊天窗。
+- **自动检查失败打扰用户**：自动检查的错误状态归为 idle，只有手动检查显示错误。
+
+### 变更
+- 版本号同步到 `0.3.0-beta.17`：`package.json`、`config.js`（关于页）、`policy.html`（隐私政策/用户协议内版本号；条款正文与日期不动）。
+- `package.json` 增加 `publish`（github / zhumo-jiabing / yueyue-download）；`nsis.artifactName` 与本版资产名对齐。
+- Release 起同时发布 `latest.yml` 与 `.blockmap`（更新器与下一版差分用）。
+
+### 安装
+- 安装包：`Yueyue-Setup-0.3.0-beta.17.exe`（254,969,419 B，sha256 `2E620CA80FCF28E3513C62ACCC953E38A9657AFC46E9BD24E74C39C1A11811E3`）。
+- 用户级安装，不弹 UAC；默认装到 `%LOCALAPPDATA%\Programs\Yueyue`。
+- 覆盖安装不会删 `%APPDATA%\yueyueapp` 里的聊天与记忆。
+- 从 beta.16 及更早升级仍需手动装一次；beta.17 起才有应用内更新链路。
 
 ## 0.3.0-beta.16 — 2026-12-02
 
