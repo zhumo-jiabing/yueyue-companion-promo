@@ -32,7 +32,7 @@
 
 **三步装完**：
 
-1. 打开 [下载页](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)，点 `Yueyue-Setup-0.3.0-beta.15.exe`
+1. 打开 [下载页](https://github.com/zhumo-jiabing/yueyue-download/releases/latest)，点 `Yueyue-Setup-0.3.0-beta.16.exe`
 2. 双击安装；SmartScreen 弹窗时点「更多信息 → 仍要运行」（安装包未签名，这是我们目前的状态，不瞒你）
 3. 装完打开，选年龄档 → 勾选同意 → 定制她的性格 → 进入安全屋
 
